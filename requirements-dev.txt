@@ -1,0 +1,4 @@
+# Development and test-only dependencies.
+-r requirements.txt
+pytest==8.0.0
+

@@ -1,0 +1,29 @@
+{
+  "demo-tenant": {
+    "tenant_id": "demo-tenant",
+    "display_name": "Demo Tenant",
+    "s3_bucket": null,
+    "aws_region": null,
+    "ingestion": { "mode": "local_sample_docs" },
+    "theme": {
+      "primary_color": "#2563eb",
+      "logo_url": null,
+      "font_family": "Inter, system-ui, sans-serif"
+    },
+    "feature_flags": {
+      "local_demo": true
+    }
+  },
+  "research-team": {
+    "tenant_id": "research-team",
+    "display_name": "Research Team",
+    "s3_bucket": null,
+    "aws_region": null,
+    "ingestion": { "mode": "local_sample_docs" },
+    "theme": {},
+    "feature_flags": {
+      "local_demo": true
+    }
+  }
+}
+
